@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow Coffee - Order</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&family=Fraunces:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="order.html" aria-current="page">Order</a>
+        <a href="media.html">Media</a>
+    </nav>
+
+    <main class="container">
+
+        <h1>Place Your Order</h1>
+
+        <form id="order-form" action="#" method="post">
+
+            <div>
+                <h2>Customer Information</h2>
+
+                <div class="field">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name">
+                </div>
+
+                <div class="field">
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email">
+                </div>
+
+                <div class="field">
+                    <label for="phone">Phone:</label>
+                    <input type="text" id="phone" name="phone">
+                </div>
+
+                <div class="field">
+                    <label for="date">Delivery Date:</label>
+                    <input type="date" id="date" name="date">
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Choose Your Coffee</h2>
+
+                <div class="field">
+                    <label for="coffee">Coffee Product:</label>
+
+                    <select id="coffee" name="coffee">
+                        <option value="cappuccino">Cappuccino</option>
+                        <option value="latte">Latte</option>
+                        <option value="americano">Americano</option>
+                    </select>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Choose Your Size</h2>
+
+                <div class="choice">
+                    <input type="radio" id="small" name="size" value="small">
+                    <label for="small">Small</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="medium" name="size" value="medium">
+                    <label for="medium">Medium</label>
+                </div>
+
+                <div class="choice">
+                    <input type="radio" id="large" name="size" value="large">
+                    <label for="large">Large</label>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Extra Options</h2>
+
+                <div class="choice">
+                    <input type="checkbox" id="extraShot" name="extras" value="extra-shot">
+                    <label for="extraShot">Extra Shot</label>
+                </div>
+
+                <div class="choice">
+                    <input type="checkbox" id="caramel" name="extras" value="caramel">
+                    <label for="caramel">Caramel</label>
+                </div>
+
+                <div class="choice">
+                    <input type="checkbox" id="vanilla" name="extras" value="vanilla">
+                    <label for="vanilla">Vanilla</label>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Customer Notes</h2>
+
+                <div class="field">
+                    <label for="notes">Additional Notes:</label>
+                    <textarea id="notes" name="notes" maxlength="200" rows="6" cols="40"></textarea>
+                </div>
+            </div>
+
+            <hr>
+
+            <div>
+                <h2>Upload Image</h2>
+
+                <div class="field">
+                    <label for="image">Upload JPG or PNG:</label>
+                    <input type="file" id="image" name="image" accept=".jpg,.png">
+                </div>
+            </div>
+
+            <hr>
+
+            <div class="btn-row">
+                <input type="submit" value="Place Order">
+                <input type="reset" value="Clear Form">
+            </div>
+
+        </form>
+
+    </main>
+
+</body>
+
+</html>
